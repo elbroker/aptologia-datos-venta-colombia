@@ -1,0 +1,11 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+Barranquilla (Colombia),venta,todos,353,530000000,350000000,735000000,152896,4992937,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-barranquilla-colombia,diciembre de 2026
+Bogotá (Colombia),venta,todos,1414,470000000,279843750,758750000,135587,6490370,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-bogota-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,todos,366,450000000,310000000,720000000,129818,5000000,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-bucaramanga-colombia,diciembre de 2026
+Cali (Colombia),venta,todos,634,398000000,260000000,661250000,114817,4510810,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-cali-colombia,diciembre de 2026
+Cartagena (Colombia),venta,todos,177,400000000,260000000,720000000,115394,4600667,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-cartagena-colombia,diciembre de 2026
+Chía (Colombia),venta,todos,200,630000000,363750000,850000000,181745,5095801,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-chia-colombia,diciembre de 2026
+Colombia,venta,todos,4282,440000000,263000000,710000000,126933,5354564,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-colombia,diciembre de 2026
+Floridablanca (Colombia),venta,todos,127,420000000,322500000,560000000,121163,4743590,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-floridablanca-colombia,diciembre de 2026
+Medellín (Colombia),venta,todos,260,660000000,403750000,982500000,190399,5923256,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-medellin-colombia,diciembre de 2026
+Soacha (Colombia),venta,todos,242,159500000,140000000,194000000,46013,3235294,COP,Colombia,https://www.aptologia.com/estudios/indice-precios-venta-soacha-colombia,diciembre de 2026

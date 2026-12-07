@@ -1,0 +1,30 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+Barranquilla (Colombia),venta,40-69,60,270000000,4841860,77891,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranquilla-colombia,diciembre de 2026
+Barranquilla (Colombia),venta,70-99,81,410000000,5000000,118278,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranquilla-colombia,diciembre de 2026
+Barranquilla (Colombia),venta,100-149,96,600000000,5187970,173090,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranquilla-colombia,diciembre de 2026
+Barranquilla (Colombia),venta,150+,75,1050000000,4597701,302908,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-barranquilla-colombia,diciembre de 2026
+Bogotá (Colombia),venta,<40,135,250000000,7179487,72121,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bogota-colombia,diciembre de 2026
+Bogotá (Colombia),venta,40-69,466,300000000,5637008,86545,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bogota-colombia,diciembre de 2026
+Bogotá (Colombia),venta,70-99,296,580000000,7041246,167321,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bogota-colombia,diciembre de 2026
+Bogotá (Colombia),venta,100-149,186,847500000,6950483,244490,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bogota-colombia,diciembre de 2026
+Bogotá (Colombia),venta,150+,168,1350000000,6476035,389453,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bogota-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,40-69,64,249000000,4724562,71832,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bucaramanga-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,70-99,134,396500000,4869677,114384,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bucaramanga-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,100-149,67,720000000,6050420,207708,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bucaramanga-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,150+,72,1040000000,4961654,300023,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-bucaramanga-colombia,diciembre de 2026
+Cali (Colombia),venta,40-69,193,245000000,4137931,70679,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-cali-colombia,diciembre de 2026
+Cali (Colombia),venta,70-99,105,430000000,5200000,124048,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-cali-colombia,diciembre de 2026
+Cali (Colombia),venta,100-149,82,565000000,5000000,162993,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-cali-colombia,diciembre de 2026
+Cali (Colombia),venta,150+,141,850000000,3593750,245211,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-cali-colombia,diciembre de 2026
+Chía (Colombia),venta,40-69,39,265000000,5208955,76448,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-chia-colombia,diciembre de 2026
+Chía (Colombia),venta,100-149,44,707500000,5769838,204102,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-chia-colombia,diciembre de 2026
+Chía (Colombia),venta,150+,70,870000000,4238618,250981,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-chia-colombia,diciembre de 2026
+Colombia,venta,<40,207,255000000,7432432,73563,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-colombia,diciembre de 2026
+Colombia,venta,40-69,1327,256000000,4732143,73852,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-colombia,diciembre de 2026
+Colombia,venta,70-99,910,480000000,5795900,138472,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-colombia,diciembre de 2026
+Colombia,venta,100-149,626,700000000,5951397,201939,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-colombia,diciembre de 2026
+Colombia,venta,150+,651,990000000,4695122,285599,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-colombia,diciembre de 2026
+Medellín (Colombia),venta,40-69,63,310000000,5689655,89430,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-medellin-colombia,diciembre de 2026
+Medellín (Colombia),venta,70-99,48,600000000,7455580,173090,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-medellin-colombia,diciembre de 2026
+Medellín (Colombia),venta,100-149,48,757500000,6483516,218527,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-medellin-colombia,diciembre de 2026
+Medellín (Colombia),venta,150+,52,1385000000,4814116,399550,COP,Colombia,https://www.aptologia.com/estudios/precio-por-tamano-venta-medellin-colombia,diciembre de 2026

@@ -1,0 +1,11 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Barranquilla (Colombia),venta,739,13,13,27,2.98,87.55,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-barranquilla-colombia,diciembre de 2026
+Bogotá (Colombia),venta,2460,17,9,34,11.22,55.85,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-bogota-colombia,diciembre de 2026
+Bucaramanga (Colombia),venta,430,6,6,6,75.12,97.44,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-bucaramanga-colombia,diciembre de 2026
+Cali (Colombia),venta,1596,27,27,33,2.82,74.25,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-cali-colombia,diciembre de 2026
+Cartagena (Colombia),venta,352,6,6,15,50.85,94.32,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-cartagena-colombia,diciembre de 2026
+Chía (Colombia),venta,312,9,9,10,7.05,80.77,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-chia-colombia,diciembre de 2026
+Colombia,venta,7808,17,9,33,16.06,69.21,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-colombia,diciembre de 2026
+Floridablanca (Colombia),venta,153,6,6,13,57.52,92.16,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-floridablanca-colombia,diciembre de 2026
+Medellín (Colombia),venta,407,15,9,35,15.23,65.36,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-medellin-colombia,diciembre de 2026
+Soacha (Colombia),venta,305,8,8,17,21.31,75.41,Colombia,https://www.aptologia.com/estudios/tiempo-publicado-venta-soacha-colombia,diciembre de 2026
